@@ -1,0 +1,15 @@
+.navbar{
+    background-color: blueviolet;
+text-decoration: none;
+justify-content: center;
+list-style: none;
+border-radius: 25px;
+
+
+
+}
+.menu{
+ display: flex;
+ gap: 70px; 
+  
+}
